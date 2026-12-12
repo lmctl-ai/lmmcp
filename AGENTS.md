@@ -2,6 +2,14 @@
 
 lmmcp is one Go binary (`github.com/lmctl-ai/lmmcp`) that exposes configured MCP servers (stdio, Streamable HTTP, legacy HTTP+SSE) through REST, a CLI and JSON-lines REST over stdio, and hosts `lmcode` programs.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmmcp
+depends_on: lmctl-ai/lmcode-go # Embedded lmcode runtime and standard library
+tests: lmctl-ai/lmmock # Loopback fixture for MCP integration and end-to-end tests
+```
+
 ## Start here
 
 - Read `durable-memory/index.md` first (project memory: interfaces, status).
